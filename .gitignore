@@ -1,0 +1,5 @@
+.venv/
+dados/bruto/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
